@@ -1,0 +1,2 @@
+# StrikeSession
+Синхрон сессий
